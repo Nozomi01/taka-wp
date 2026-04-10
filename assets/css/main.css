@@ -1,0 +1,74 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#products-information {
+  scroll-margin-top: 110px; /* sticky header offset */
+}
+
+
+/* body {
+  font-family: 'Noto Sans JP', sans-serif;
+  color: #343434;
+} */
+
+.font-inter {
+  font-family: 'Inter', 'Noto Sans JP', sans-serif;
+}
+
+.font-noto-serif-jp {
+  font-family: 'Noto Serif JP', sans-serif;
+}
+
+.font-montserrat {
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+.font-noto-sans-jp {
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+.font-cormorant-garamond {
+  font-family: 'Cormorant Garamond', sans-serif;
+}
+
+.decorative-line::before,
+.decorative-line::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+
+.decorative-line::before {
+  left: 0;
+}
+
+.decorative-line::after {
+  right: 0;
+}
+
+/* Mobile menu overlay */
+#mobile-menu {
+  transform-origin: top center;
+  transform: scaleY(0);
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#mobile-menu.mobile-menu-open {
+  transform: scaleY(1);
+  pointer-events: auto;
+}
